@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Chroma Database
+chroma_db_hyde/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
